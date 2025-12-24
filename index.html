@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thatix</title>
+    <link rel="shortcut icon" href="./images/card.jpg" type="image/x-icon">
+    <!-- g-fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <!-- cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- ex-css -->
+     <link rel="stylesheet" href="style.css">
+     
+</head>
+<body>
+  <!-- header-section   -->
+   <div class="header">
+    <div class="logo-section">
+<img src="images/logo.png" alt="header-logo">
+    </div>
+    <div class="header-bottom">
+<div class="header-bottom-text">
+    <h1>Search Your Favorite Recipe</h1>
+<p>A handful of simple ingredients typify the fresh, vibrant flavors of Greek cooking</p>
+</div>
+    </div>
+   </div>
+   <!-- product-section -->
+<div class="product-section">
+    <div class="product-search">
+        <input type="search" id="sinput">
+        <span><i class="fa-solid fa-magnifying-glass"></i></span>
+    </div>
+    <h2 class="product-title">Latest Recepies</h2>
+    <div id="product-container">
+        <div id="product-item">
+           
+        </div>
+        
+    </div>
+    <p id="no-product" style="display:none; text-align:center; margin-top:20px;">
+  No product available
+</p>
+
+</div>
+<!-- Product Details Modal -->
+<div id="product-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <img id="modal-img" src="" alt="">
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+  </div>
+</div>
+
+<script src="app.js">
+    
+</script>
+</body>
+</html>
